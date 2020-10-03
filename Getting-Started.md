@@ -57,7 +57,7 @@
        Text = "Houston, we have a problem...",
        Type = AlertType.Danger,
        Dismissible = false,
-       Errors = errors
+       Errors = formErrors
    };
    ```
 5. Call `TempData.SetFormMessage` to set the Form Alert to show on next page render.
