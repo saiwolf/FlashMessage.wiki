@@ -24,7 +24,8 @@
         Title = "Optional Title",
         Text = "Message Content.",
         Type = AlertType.Danger,
-        Dismissible = true
+        Dismissible = true,
+        UseBootstrap4 = false, // Set to `true` if you want to use Bootstrap 4.6.x
     };
 
     TempData.SetFlashMessage(alertMessage);
@@ -57,6 +58,7 @@
        Text = "Houston, we have a problem...",
        Type = AlertType.Danger,
        Dismissible = false,
+       UseBootstrap4 = false, // Set to `true` if you want to use Bootstrap 4.6.x
        Errors = formErrors
    };
    ```
